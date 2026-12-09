@@ -1,0 +1,39 @@
+name: Feature
+description: Intended behaviour does not exist yet.
+body:
+  - type: textarea
+    id: user-need
+    attributes:
+      label: User need
+      description: Who needs this and what for.
+    validations:
+      required: true
+  - type: textarea
+    id: intended-behaviour
+    attributes:
+      label: Intended behaviour
+      description: What the software should do once this is done.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        - [ ] 
+    validations:
+      required: true
+  - type: textarea
+    id: done-when
+    attributes:
+      label: Done when
+      value: |
+        - [ ] 
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+    validations:
+      required: false

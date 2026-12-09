@@ -1,0 +1,56 @@
+name: Bug
+description: Existing behaviour contradicts intended behaviour.
+body:
+  - type: textarea
+    id: what-happens
+    attributes:
+      label: What happens
+      description: One or two sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      value: |
+        1. 
+    validations:
+      required: true
+  - type: textarea
+    id: expected-actual
+    attributes:
+      label: Expected vs. actual
+      value: |
+        - **Expected:** 
+        - **Actual:** 
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Location
+      description: File and line, route, or screen.
+    validations:
+      required: false
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact
+      description: Who is affected and how badly. The triager reads this to set priority.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Paste logs as text; they are rendered as code.
+      render: text
+    validations:
+      required: false
+  - type: textarea
+    id: search-terms
+    attributes:
+      label: Search terms tried
+      description: The terms you searched open and closed issues with before filing.
+    validations:
+      required: true
