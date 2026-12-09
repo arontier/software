@@ -16,7 +16,7 @@ To sync groupware contact with your Mac/iPhone or Android, please read https://s
 Basically groupware contact supports [CardDAV](https://en.wikipedia.org/wiki/CardDAV). 
 The following information can be used in Section 1.1.7 of the above reference:
 
-* Server: `arontier.daouoffice.com`
+* Server: `dav.daouoffice.com` (works from 2026-11-29 15:00 KST; before then, use `arontier.daouoffice.com`)
 * Username: your company email address
 * Password: password for your company email address
 
