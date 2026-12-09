@@ -1,0 +1,30 @@
+name: Docs
+description: Prose is wrong, missing, or misleading; behaviour does not change.
+body:
+  - type: input
+    id: page-audience
+    attributes:
+      label: Page and audience
+      description: Which document or page, and who reads it.
+    validations:
+      required: true
+  - type: textarea
+    id: wrong-missing
+    attributes:
+      label: What is wrong or missing
+    validations:
+      required: true
+  - type: textarea
+    id: done-when
+    attributes:
+      label: Done when
+      value: |
+        - [ ] 
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+    validations:
+      required: false

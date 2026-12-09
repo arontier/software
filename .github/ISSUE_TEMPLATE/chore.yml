@@ -1,0 +1,31 @@
+name: Chore
+description: "Behaviour does not change, but code or its tooling does: refactors, dependencies, CI, releases."
+body:
+  - type: textarea
+    id: what-why-now
+    attributes:
+      label: What changes, and why now
+      description: The refactor, dependency, CI, release or tooling change, and what makes it due.
+    validations:
+      required: true
+  - type: textarea
+    id: risk-rollback
+    attributes:
+      label: Risk and rollback
+      description: What could break, and how to undo it.
+    validations:
+      required: true
+  - type: textarea
+    id: done-when
+    attributes:
+      label: Done when
+      value: |
+        - [ ] 
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+    validations:
+      required: false

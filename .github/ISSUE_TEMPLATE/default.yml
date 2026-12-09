@@ -1,0 +1,18 @@
+name: Other / not sure
+description: Anything that is not clearly a bug, feature, docs or chore. The triager decides the kind.
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What you need and why.
+    validations:
+      required: true
+  - type: textarea
+    id: done-when
+    attributes:
+      label: Done when
+      value: |
+        - [ ] 
+    validations:
+      required: false
